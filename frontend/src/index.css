@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap');
+
+:root {
+  --bg: #080808;
+  --bg-panel: #0f0f0f;
+  --bg-elevated: #161616;
+  --text: #e8e4dc;
+  --text-muted: #7a7568;
+  --accent: #ff2a00;
+  --accent-dim: #991800;
+  --amber: #ffaa00;
+  --green: #3dffa0;
+  --green-dim: #1a6640;
+  --border: #2a2520;
+  --glow: rgba(255, 42, 0, 0.35);
+
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+  --font-display: 'Playfair Display', Georgia, serif;
+
+  --category-accent: var(--accent);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-mono);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+/* Category theming */
+.category-situationship { --category-accent: #ff2a6a; }
+.category-friendship { --category-accent: #00d4ff; }
+.category-job { --category-accent: #ffaa00; }
+.category-family { --category-accent: #b366ff; }
+.category-roommate { --category-accent: #66ff88; }
